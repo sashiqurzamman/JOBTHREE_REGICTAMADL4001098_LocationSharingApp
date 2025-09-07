@@ -1,9 +1,32 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.JOBTHREE_REGICTAMADL4001098_LocationSharingApp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+    <style name="Theme.JOBTHREE_REGICTAMADL4001098_LocationSharingApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Core brand colors -->
+        <item name="colorPrimary">@color/brandPrimary</item>
+        <item name="colorOnPrimary">@color/brandOnPrimary</item>
+        <item name="colorSecondary">@color/brandSecondary</item>
+        <item name="android:colorBackground">@color/brandBackground</item>
+        <item name="colorSurface">@color/brandSurface</item>
+        <item name="colorOnSurface">@color/brandOnSurface</item>
+        <item name="android:statusBarColor">@color/brandPrimary</item>
+
+        <!-- Default text/button styles -->
+        <item name="android:buttonStyle">@style/Widget.App.Button.Primary</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button.Primary</item>
+        <item name="android:textViewStyle">@style/Widget.App.Text.Body</item>
     </style>
 
-    <style name="Theme.JOBTHREE_REGICTAMADL4001098_LocationSharingApp" parent="Base.Theme.JOBTHREE_REGICTAMADL4001098_LocationSharingApp" />
+    <!-- Buttons -->
+    <style name="Widget.App.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/brandPrimary</item>
+        <item name="android:textColor">@color/brandOnPrimary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Text -->
+    <style name="Widget.App.Text.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/brandOnSurface</item>
+    </style>
 </resources>

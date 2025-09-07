@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="brandPrimary">#6750A4</color>      <!-- lavender -->
+    <color name="brandOnPrimary">#FFFFFF</color>
+    <color name="brandSecondary">#4E8098</color>    <!-- teal gray -->
+    <color name="brandBackground">#F7F5FF</color>   <!-- very light lavender -->
+    <color name="brandSurface">#FFFFFF</color>
+    <color name="brandOnSurface">#222222</color>
+    <color name="brandOutline">#D5D1E8</color>      <!-- soft outline -->
 </resources>
