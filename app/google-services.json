@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "356228999614",
+    "project_id": "locationsharingappjob3-3b76e",
+    "storage_bucket": "locationsharingappjob3-3b76e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356228999614:android:25fb47450ddbbf7d07b1ef",
+        "android_client_info": {
+          "package_name": "com.example.jobthree_regictamadl4001098_locationsharingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTcQO3yL2fZ77dUC5jDM-PpFY4J4PpKfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
